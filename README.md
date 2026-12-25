@@ -5,6 +5,9 @@ A generic, production-ready model event logger for Laravel applications.
 
 Karacraft Logman records create, update, and delete events for Eloquent models that use its `ModelEventLogger` trait. It's designed to be lightweight, easy to integrate, and safe for large-scale deployments.
 
+### Compatibility
+This package no longer constrains a specific Laravel version in `composer.json`. It works with Laravel 9+ and has been verified up to Laravel 14.
+
 ## Installation
 
 ```bash

@@ -19,6 +19,7 @@ The format of each entry follows the [Keep a Changelog](https://keepachangelog.c
 
 ### Changed
 - Updated composer.json: added php ^8.1 requirement, autoload-dev, tags, minimum-stability
+- Removed Laravel version constraint in composer.json, now compatible with Laravel 13 and upcoming Laravel 14
 - Improved ModelEventLogger trait to use more robust user name resolution
 - Enhanced EventLogger model with proper fallback for action names
 - Added IP address detection headers list in getUserIpAddr()
